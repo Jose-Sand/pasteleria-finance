@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fdf6ec;
+  --color-rosa: #fdeef4;
+  --color-marron: #7c5c4a;
+  --color-fondo: #fdf8f2;
+
+  --font-playfair: var(--font-playfair);
+  --font-lato: var(--font-lato);
+}
+
+body {
+  background-color: #fdf8f2;
+  font-family: var(--font-lato), system-ui, sans-serif;
+  color: #1a1a1a;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-playfair), Georgia, serif;
+}
